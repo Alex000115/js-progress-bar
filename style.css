@@ -1,0 +1,26 @@
+body{
+  background:#020617;
+  color:white;
+  font-family:Arial;
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+.box{
+  width:300px;
+  height:20px;
+  background:#1e293b;
+  border-radius:10px;
+  overflow:hidden;
+  margin-bottom:12px;
+}
+#bar{
+  height:100%;
+  width:0%;
+  background:#22c55e;
+}
+button{
+  padding:8px 16px;
+}
